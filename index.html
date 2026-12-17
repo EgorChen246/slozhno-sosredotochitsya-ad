@@ -21,194 +21,230 @@
   </head>
 
   <body class="page">
-    <div class="page__inner">
-      <header class="header decorated-zone">
-        <span class="header__rec" aria-hidden="true">
-          REC
-        </span>
+    <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">REC</span>
 
-        <nav class="header__theme-menu" aria-label="Переключение темы">
-          <ul class="header__theme-menu-list">
-            <li class="header__theme-menu-item">
-              <button
-                class="header__theme-menu-button header__theme-menu-button_type_light"
-                type="button"
-              >
-                День
-              </button>
-            </li>
-            <li class="header__theme-menu-item">
-              <button
-                class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-                type="button"
-                disabled
-              >
-                Авто
-              </button>
-            </li>
-            <li class="header__theme-menu-item">
-              <button
-                class="header__theme-menu-button header__theme-menu-button_type_dark"
-                type="button"
-              >
-                Неон
-              </button>
-            </li>
-          </ul>
-        </nav>
+      <nav class="header__theme-menu" aria-label="Переключение темы">
+        <ul class="header__theme-menu-list">
+          <li class="header__theme-menu-item">
+            <button
+              class="header__theme-menu-button header__theme-menu-button_type_light"
+              type="button"
+            >
+              День
+            </button>
+          </li>
+          <li class="header__theme-menu-item">
+            <button
+              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
+              type="button"
+              disabled
+            >
+              Авто
+            </button>
+          </li>
+          <li class="header__theme-menu-item">
+            <button
+              class="header__theme-menu-button header__theme-menu-button_type_dark"
+              type="button"
+            >
+              Неон
+            </button>
+          </li>
+        </ul>
+      </nav>
 
-        <div class="header__content">
-          <h1 class="header__title">
-            сложно сосредоточиться
-          </h1>
-          <p class="header__description title-decor">
-            А когда всё время отвлекаешься, сложно работать и просто жить.
-            Здесь собраны техники, которые помогут вернуть внимание.
-          </p>
+      <h1 class="header__title">no focus</h1>
+
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
+    </header>
+
+    <main class="main content">
+      <section class="section intro" aria-labelledby="intro-title">
+        <h2 class="section__title" id="intro-title">
+          Почему сосредоточиться так сложно
+        </h2>
+
+        <div class="section__content">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Когда одновременно приходится выполнять несколько важных задач,
+              мозгу становится сложнее удерживать внимание. Постоянное
+              переключение между делами приводит к усталости и ошибкам.
+              Исследователи
+              <a href="https://www.apa.org/topics/research/multitasking">выяснили</a>,
+              что выполнение нескольких задач одновременно снижает
+              эффективность работы.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title title-decor">Дофамин</h3>
+            <p class="card__text">
+              Мы часто отвлекаемся от сложных задач на более приятные занятия.
+              Дофамин участвует в работе системы вознаграждения мозга.
+              Поэтому желание проверить социальные сети может мешать
+              сосредоточиться на работе.
+            </p>
+          </article>
         </div>
-      </header>
-        <main class="main content">
-          <section class="section intro" aria-labelledby="intro-title">
-            <h2 class="section__title title-decor" id="intro-title">
-              Почему мы отвлекаемся
-            </h2>
-            <div class="section__content">
-              <p class="section__text">
-                В современном мире внимание — самый ценный ресурс. Мы постоянно
-                переключаемся между задачами, уведомлениями и окнами браузера.
-              </p>
-              <p class="section__text">
-                Мозг не успевает восстановиться и начинает уставать. В таком
-                состоянии сложно удерживать фокус даже на простых делах.
-              </p>
-            </div>
-          </section>
+      </section>
 
-          <section class="section advices" aria-labelledby="advices-title">
-            <h2 class="section__title" id="advices-title">
-              Что поможет
-            </h2>
-            <div class="section__grid">
-              <article class="card">
-                <h3 class="card__title title-decor">
-                  Ограничить фоновый шум
-                </h3>
-                <p class="card__text">
-                  Выключите лишние уведомления и звуки. Оставьте только то, что
-                  важно действительно сейчас.
-                </p>
-              </article>
-              <article class="card">
-                <h3 class="card__title title-decor">
-                  Делать паузы
-                </h3>
-                <p class="card__text">
-                  Небольшой перерыв раз в 40–50 минут помогает сохранить
-                  концентрацию дольше и не выгорать.
-                </p>
-              </article>
-              <article class="card">
-                <h3 class="card__title title-decor">
-                  Планировать день
-                </h3>
-                <p class="card__text">
-                  Записывайте задачи и оценивайте, сколько времени займёт каждая.
-                  Так проще не распыляться и доводить дела до конца.
-                </p>
-              </article>
-            </div>
-          </section>
+      <section class="section advices" aria-labelledby="advices-title">
+        <h2 class="section__title" id="advices-title">
+          Что снижает концентрацию внимания?
+        </h2>
 
-          <section class="section focus" aria-labelledby="focus-title">
-            <h2 class="section__title title-decor" id="focus-title">
-              Как тренировать внимание
-            </h2>
-            <div class="section__content section__content_columns">
-              <article class="card card_type_compact">
-                <h3 class="card__title">
-                  Однозадачность
-                </h3>
-                <p class="card__text">
-                  Попробуйте хотя бы час в день посвящать только одной задаче.
-                  Закройте лишние вкладки и уберите телефон.
-                </p>
-              </article>
-              <article class="card card_type_compact">
-                <h3 class="card__title">
-                  Наблюдательность
-                </h3>
-                <p class="card__text">
-                  Выберите предмет вокруг и в течение минуты рассматривайте только
-                  его, замечая детали. Это простое, но эффективное упражнение.
-                </p>
-              </article>
-              <article class="card card_type_compact">
-                <h3 class="card__title">
-                  Цифровой детокс
-                </h3>
-                <p class="card__text">
-                  Устройте вечер без гаджетов раз в неделю, чтобы мозг смог
-                  отдохнуть от постоянного потока информации.
-                </p>
-              </article>
-            </div>
-          </section>
+        <div class="section__grid">
+          <article class="card">
+            <h3 class="card__title title-decor">Концентрация</h3>
+            <p class="card__text">
+              Постоянное напряжение и необходимость следить за окружающими
+              событиями утомляют. Вниманию необходимо давать время на отдых
+              и восстановление.
+            </p>
+          </article>
 
-          <section class="section gallery" aria-labelledby="gallery-title">
-            <h2 class="section__title" id="gallery-title">
-              Галерея
-            </h2>
-            <div class="gallery__grid">
-              <figure class="gallery__item">
-                <img
-                  class="gallery__image"
-                  src="./images/sunset.png"
-                  alt="Закат над городом"
-                  loading="lazy"
-                />
-              </figure>
-              <figure class="gallery__item">
-                <img
-                  class="gallery__image"
-                  src="./images/ice-cream.png"
-                  alt="Пломбир в вафельном стаканчике"
-                  loading="lazy"
-                />
-              </figure>
-              <figure class="gallery__item">
-                <img
-                  class="gallery__image"
-                  src="./images/tape.png"
-                  alt="Магнитная кассета на столе"
-                  loading="lazy"
-                />
-              </figure>
-              <figure class="gallery__item">
-                <img
-                  class="gallery__image"
-                  src="./images/books.png"
-                  alt="Стопка книг на кровати"
-                  loading="lazy"
-                />
-              </figure>
-              <figure class="gallery__item">
-                <img
-                  class="gallery__image"
-                  src="./images/street.png"
-                  alt="Ночная улица в неоновом освещении"
-                  loading="lazy"
-                />
-              </figure>
-            </div>
-          </section>
+          <article class="card">
+            <h3 class="card__title title-decor">Еда</h3>
+            <p class="card__text">
+              Быстрые углеводы дают организму энергию, но после её кратковременного
+              подъёма может возникнуть усталость. Сбалансированное питание
+              помогает поддерживать работоспособность.
+            </p>
+          </article>
 
+          <article class="card">
+            <h3 class="card__title title-decor">Гаджеты</h3>
+            <p class="card__text">
+              Уведомления, социальные сети и постоянное переключение между
+              приложениями мешают удерживать внимание. После отвлечения
+              требуется время, чтобы вернуться к основной задаче.
+            </p>
+          </article>
+        </div>
+      </section>
 
-        </main>
-        <footer class="footer decorated-zone">
-          <h2 class="footer__title">
-            сложно сосредоточиться
-          </h2>
-        </footer>
-    </div>  
+      <section class="section focus" aria-labelledby="focus-title">
+        <h2 class="section__title" id="focus-title">
+          Как концентрироваться лучше, чем золотая рыбка
+          (то есть дольше трёх секунд)
+        </h2>
+
+        <div class="section__content">
+          <h3 class="card__title title-decor">
+            5 простых (на самом деле не очень) советов
+          </h3>
+
+          <article class="card card_type_compact">
+            <h4 class="card__title title-decor">
+              Представьте небо и облака
+            </h4>
+            <p class="card__text">
+              Попробуйте ненадолго закрыть глаза и представить свои мысли
+              в виде облаков. Такое упражнение помогает переключить внимание
+              и вернуться к настоящему моменту.
+            </p>
+          </article>
+
+          <article class="card card_type_compact">
+            <h4 class="card__title title-decor">Включите музыку</h4>
+            <p class="card__text">
+              Выберите спокойную музыку, которая не будет отвлекать
+              от основной задачи. Также можно попробовать белый шум.
+            </p>
+          </article>
+
+          <article class="card card_type_compact">
+            <h4 class="card__title title-decor">Прогуляйтесь</h4>
+            <p class="card__text">
+              Сделайте перерыв и прогуляйтесь на свежем воздухе.
+              Исследование
+              <a href="https://www.sciencedirect.com/science/article/pii/S0169204615000286">показало</a>,
+              что даже наблюдение за природой может положительно
+              влиять на внимание.
+            </p>
+          </article>
+
+          <article class="card card_type_compact">
+            <h4 class="card__title title-decor">Хорошо ешьте</h4>
+            <p class="card__text">
+              Старайтесь питаться разнообразно. Добавляйте в рацион
+              овощи, фрукты, бобовые и цельнозерновые продукты.
+            </p>
+          </article>
+
+          <article class="card card_type_compact">
+            <h4 class="card__title title-decor">Читайте</h4>
+            <p class="card__text">
+              Чтение книг помогает практиковать длительное удержание
+              внимания. Выберите интересную книгу и выделите время
+              для чтения без отвлекающих уведомлений.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 class="gallery__title title-decor" id="gallery-title">
+          А можно в картинках?
+        </h2>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item">
+            <img
+              class="gallery__image"
+              src="./images/sunset.png"
+              alt="Закат над морем"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              class="gallery__image"
+              src="./images/ice-cream.png"
+              alt="Мороженое в виде котиков"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              class="gallery__image"
+              src="./images/tape.png"
+              alt="Аудиокассета"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              class="gallery__image"
+              src="./images/books.png"
+              alt="Стопка книг"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="gallery__item">
+            <img
+              class="gallery__image"
+              src="./images/street.png"
+              alt="Улица в розовых и фиолетовых тонах"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title">focus</h2>
+    </footer>
   </body>
 </html>
