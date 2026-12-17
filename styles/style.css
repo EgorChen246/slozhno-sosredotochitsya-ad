@@ -241,7 +241,7 @@ a:focus-visible {
 
   .header,
   .footer {
-    min-block-size: 768px;
+    min-block-size: 100vh;
   }
 
   .header__content {
